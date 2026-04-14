@@ -1,0 +1,3 @@
+D:/MyCodes/Clion/Mini_OS_Project/cmake-build-debug/CMakeFiles/Mini_OS_Project.dir
+D:/MyCodes/Clion/Mini_OS_Project/cmake-build-debug/CMakeFiles/edit_cache.dir
+D:/MyCodes/Clion/Mini_OS_Project/cmake-build-debug/CMakeFiles/rebuild_cache.dir
